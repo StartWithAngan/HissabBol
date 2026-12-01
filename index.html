@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111820">
+  <meta name="description" content="Hisaab Bol — voice-first wage, attendance and workforce management for India.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <title>Hisaab Bol · Workforce & Wage Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="modern.css">
+</head>
+<body>
+  <div id="authRoot" class="auth-root" aria-live="polite"></div>
+  <div id="app" class="app-shell" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark">ह</div>
+        <div class="brand-text"><strong>हिसाब बोल <span>Hisaab Bol</span></strong><small>Workforce & wage book</small></div>
+      </div>
+      <button class="business-switch" data-action="business-menu"><span class="business-icon">⌂</span><span><b id="businessName">Sharma Construction</b><small>Business workspace</small></span><span class="chevron">⌄</span></button>
+      <nav class="side-nav" aria-label="Main navigation">
+        
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon" data-icon="grid"></span><span>Dashboard</span></button>
+        <button class="nav-item voice-nav" data-page="voice"><span class="nav-icon" data-icon="mic"></span><span>Voice Assistant</span><i class="sparkle">✦</i></button>
+        <button class="nav-item" data-page="workers"><span class="nav-icon" data-icon="users"></span><span>Workers</span></button>
+        <button class="nav-item" data-page="attendance"><span class="nav-icon" data-icon="calendar"></span><span>Attendance</span></button>
+        <button class="nav-item" data-page="transactions"><span class="nav-icon" data-icon="arrows"></span><span>Transactions</span></button>
+        
+        <button class="nav-item" data-page="payroll"><span class="nav-icon" data-icon="wallet"></span><span>Payroll</span></button>
+        
+        <button class="nav-item" data-page="reports"><span class="nav-icon" data-icon="chart"></span><span>Reports</span></button>
+        
+        <button class="nav-item" data-page="settings"><span class="nav-icon" data-icon="settings"></span><span>Settings</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="plan-note"><span class="plan-dot"></span><span><b>Local workspace</b><small>Your records stay on this device</small></span></div>
+        <div class="user-mini"><div class="user-avatar">RS</div><div><b>Rajesh Sharma</b><small>Owner · Administrator</small></div><button class="icon-btn" aria-label="Account" title="Account">⋯</button></div>
+      </div>
+    </aside>
+    <div class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu icon-btn" data-action="toggle-sidebar" aria-label="Open navigation"><span data-icon="menu"></span></button>
+        <div class="topbar-title" id="topbarTitle">Dashboard</div>
+        <div class="global-search"><span data-icon="search"></span><input id="globalSearch" type="search" placeholder="Search workers, transactions…"><kbd>⌘ K</kbd></div>
+        <div class="topbar-actions">
+          <div class="lang-switch" role="group" aria-label="Voice and response language"><button class="selected" data-lang="en">EN</button><button data-lang="hi">हि</button><button data-lang="mr">मर</button></div>
+          <button class="icon-btn notification-btn" data-action="notifications" aria-label="Notifications"><span data-icon="bell"></span><i></i></button>
+          <button class="profile-trigger" data-action="account-menu"><span class="profile-avatar">RS</span><span class="profile-name">Rajesh Sharma</span><span class="chevron">⌄</span></button>
+        </div>
+      </header>
+      <main id="view" class="content" aria-live="polite"></main>
+      <footer class="app-footer"><span>Hisaab Bol <b>·</b> Speak the work. We'll handle the numbers.</span><span id="storageStatus">Local data · IndexedDB</span></footer>
+    </div>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="modern-app.js"></script>
+</body>
+</html>

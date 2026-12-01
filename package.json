@@ -1,0 +1,17 @@
+{
+  "name": "hisaab-bol",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hisaab Bol — premium voice-first workforce and wage management for India",
+  "scripts": {
+    "start": "node serve.mjs",
+    "dev": "node serve.mjs",
+    "test": "node --test test/*.test.js",
+    "check": "node --check modern-app.js && node --check auth.js && node --check serve.mjs && node --check store.js && node --check ledger.js && node --check parser.js && node --check dialog.js && node --check slip.js && node --check speech.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

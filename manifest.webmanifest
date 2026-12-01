@@ -1,0 +1,14 @@
+{
+  "name": "Hisaab Bol · Workforce & Wage Management",
+  "short_name": "Hisaab Bol",
+  "description": "Voice-first workforce and wage management for India.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e7",
+  "theme_color": "#07976c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
